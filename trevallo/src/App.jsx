@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import style from './App.module.scss'
 import logo from './images/Travello.png'
+import logoFooter from './images/Group590.png'
 import img1 from './images/Traveller1.png'
 import image_1 from './images/Image_1.png'
 import img27 from './images/image27.png'
@@ -167,7 +168,7 @@ function App() {
       </main>
       <footer>
         <div>
-          <img src={logo} />
+          <img src={logoFooter} />
           <p>Book your trip in minute, get full <br />
             Control for much longer.
           </p>

@@ -1,0 +1,29 @@
+.blok {
+    width: 252px;
+    height: 417px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 39px;
+    border-radius: 47.88px;
+
+    //box-shadow: 0px 133.01px 106.41px 0px #00000005;
+
+
+
+    //background-color: rgb(101, 54, 54);
+
+    h4 {
+        font: 600 27px Open Sans;
+        text-align: center;
+        color: #1E1D4C;
+    }
+
+    .textP {
+        font: 500 21px Poppins;
+        line-height: 34.58px;
+        text-align: center;
+        color: #5E6282;
+    }
+}

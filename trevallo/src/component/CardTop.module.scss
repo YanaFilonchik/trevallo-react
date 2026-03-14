@@ -1,0 +1,60 @@
+@mixin text($s, $w, $c, $ff) {
+    font-size: $s;
+    font-weight: $w;
+    color: $c;
+    font-family: $ff;
+}
+
+@mixin flex($gap, $jc: start, $ai: start, $fd: row) {
+    display: flex;
+    gap: $gap;
+    flex-direction: $fd;
+    justify-content: $jc;
+    align-items: $ai;
+}
+
+
+.slider {
+    @include flex(35px, space-between, center, column);
+    border-bottom-right-radius: 31.92px;
+    border-bottom-left-radius: 31.92px;
+
+    img {
+        width: 421px;
+        height: 454px;
+        border-top-left-radius: 31.92px;
+        border-top-right-radius: 31.92px;
+    }
+
+    .text {
+        display: flex;
+        justify-content: space-between;
+        width: 90%;
+
+        p {
+            @include text(24px, 500, #5E6282, Poppins);
+            line-height: 125%;
+        }
+    }
+
+    .positon {
+        display: flex;
+        gap: 19px;
+        width: 90%;
+        padding-bottom: 56px;
+
+        img {
+            width: 27px;
+            height: 27px;
+        }
+
+        p {
+            @include text(21.28px, 700, #5E6282, Poppins);
+            line-height: 125%;
+        }
+    }
+
+    &:hover {
+        box-shadow: 0px 133.01px 106.41px 0px #00000015;
+    }
+}

@@ -1,4 +1,5 @@
 import style from './Card.module.scss'
+
 function Card(props) {
     return (
         <div className={style.blok}>
